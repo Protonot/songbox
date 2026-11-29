@@ -19,13 +19,15 @@
         "wmsjsteam.com",
         "dl.steam.clngaa.com",
         "dl.steam.ksyna.com",
+        "gstore.val.manlaxy.com",
         "st.dl.bscstorage.net",
         "st.dl.eccdnx.com",
         "st.dl.pinyuncloud.com",
         "xz.pphimalayanrt.com",
         "steampipe.steamcontent.tnkjmec.com",
         "steampowered.com.8686c.com",
-        "steamstatic.com.8686c.com"
+        "steamstatic.com.8686c.com",
+        "cn.download.nvidia.com"
       ],
       "domain_suffix": [
         "13th.tech",
@@ -314,6 +316,7 @@
         "steamusercontent.com",
         "steamchina.com",
         "foxmail.com",
+        "gcloudsvcs.com",
         "gtimg.com",
         "idqqimg.com",
         "igamecj.com",
@@ -614,7 +617,12 @@
         "zhongsou.com",
         "zhuihd.com",
         "cmbchina.com",
-        "95516.com"
+        "95516.com",
+        "made-in-china.com",
+        "micstatic.com",
+        "focuschina.com",
+        "vemic.com",
+        "trademessenger.com"
       ],
       "domain_keyword": [
         "360buy",
